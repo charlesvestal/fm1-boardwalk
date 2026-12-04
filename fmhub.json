@@ -1,0 +1,10 @@
+{
+  "what": "A seaside arcade of 17 music games at golden hour: ring changes on tower bells, name notes by ear, play falling tiles, fly a gull, or ride a melody roller coaster. Earn tickets to trade at the prize counter.",
+  "author": "Charles Vestal",
+  "kinds": ["other"],
+  "devices": ["m-vave-fm-1"],
+  "play": "https://charlesvestal.github.io/fm1-boardwalk/emu/",
+  "cheat": "https://charlesvestal.github.io/fm1-boardwalk/",
+  "image": "app/site/img/boardwalk.png",
+  "color": "#E5482E"
+}
